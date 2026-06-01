@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DES-Encryption": {
+      "commandName": "Project",
+      "commandLineArgs": "-d ..\\..\\..\\TestFiles\\key.key ..\\..\\..\\TestFiles\\encrypted.bin ..\\..\\..\\TestFiles\\output.txt"
+    }
+  }
+}
